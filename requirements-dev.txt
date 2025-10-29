@@ -137,7 +137,7 @@ jupyter-core==5.7.2
     #   nbformat
 jupyterlab-pygments==0.3.0
     # via nbconvert
-kaleido==0.2.1
+kaleido==1.1.0
     # via PyProBE (pyproject.toml)
 kiwisolver==1.4.7
     # via matplotlib
