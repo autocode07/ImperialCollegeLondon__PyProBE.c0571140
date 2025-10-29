@@ -41,7 +41,7 @@ build==1.2.1
     # via pip-tools
 cachetools==5.5.0
     # via streamlit
-casadi==3.6.6
+casadi==3.7.2
     # via pybamm
 certifi==2024.7.4
     # via requests
