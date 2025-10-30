@@ -33,12 +33,6 @@ class Basytec(BaseCycler):
             pl.DataFrame | pl.LazyFrame: The DataFrame.
         """
         n_header_lines = 0
-        with open(filepath, "r", encoding="utf-8") as file:
-            for line in file:
-                if line.startswith("~"):
-                    n_header_lines += 1
-                    if line.startswith("~Start of Test"):
-                        start_time_line = line
 
         _, value = start_time_line.split(": ")
         start_time = datetime.strptime(value.strip(), "%d.%m.%Y %H:%M:%S")
