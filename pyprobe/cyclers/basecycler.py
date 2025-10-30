@@ -472,13 +472,14 @@ class BaseCycler(BaseModel):
         ).to_default_unit()
 
     @property
-    def step(self) -> pl.Expr:
+    @property
+    def step(self) ->pl.Expr:
         """Identify the step number.
 
         Returns:
             pl.Expr: A polars expression for the step number.
         """
-        return pl.col("Step")
+        return pl.col(self._column_map["Step"]["Cycler column name"]).cast(pl.Int64).alias("Step")
 
     @property
     def cycle(self) -> pl.Expr:
