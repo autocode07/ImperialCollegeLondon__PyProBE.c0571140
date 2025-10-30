@@ -36,12 +36,6 @@ class BaseCycler(BaseModel):
         Returns:
             str: The input data path.
         """
-        if "*" in value:
-            files = glob.glob(value)
-            if len(files) == 0:
-                raise ValueError(f"No files found with the pattern {value}.")
-        elif not os.path.exists(value):
-            raise ValueError(f"File not found: path {value} does not exist.")
         return value
 
     @field_validator("column_dict")
