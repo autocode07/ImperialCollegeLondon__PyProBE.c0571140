@@ -409,7 +409,8 @@ class BaseCycler(BaseModel):
         return Units("Voltage", self._column_map["Voltage"]["Unit"]).to_default_unit()
 
     @property
-    def charge_capacity(self) -> pl.Expr:
+    @property
+    def charge_capacity(self) ->pl.Expr:
         """Identify and format the charge capacity column.
 
         Returns:
