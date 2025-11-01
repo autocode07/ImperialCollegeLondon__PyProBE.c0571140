@@ -62,7 +62,7 @@ jsonschema==4.23.0
     # via altair
 jsonschema-specifications==2023.12.1
     # via jsonschema
-kaleido==0.2.1
+kaleido==1.1.0
     # via PyProBE (pyproject.toml)
 kiwisolver==1.4.7
     # via matplotlib
